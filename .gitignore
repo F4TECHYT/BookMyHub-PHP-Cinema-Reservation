@@ -1,0 +1,11 @@
+# Logs
+/logs/
+*.log
+
+# User Uploads (Keep the folder, but ignore the files)
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# OS junk
+Thumbs.db
+.DS_Store
